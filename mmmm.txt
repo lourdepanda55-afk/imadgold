@@ -1,0 +1,99 @@
+index.html
+login.html
+dashboard.html
+payment.html
+404.html
+style.css
+script.js
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>CryptoGold</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>مرحبا بك في CryptoGold</h1>
+<a href="login.html">تسجيل الدخول</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>لوحة التحكم</h2>
+<a href="payment.html">شراء Bitcoin أو ذهب</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Payment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>شراء Bitcoin أو ذهب</h2>
+<p>هذه صفحة وهمية للشراء فقط.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>404</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>404</h1>
+<p>الصفحة غير موجودة</p>
+<a href="index.html">العودة للرئيسية</a>
+</body>
+</html>
+body {background: #111;
+  color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+  padding: 40px;}
+
+a, button {color: #ffd700;
+  font-size: 20px;
+  margin: 10px;
+  display: block;
+  text-decoration: none;}
+
+input {display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;}
+
+button {background: transparent;
+  border: 1px solid #ffd700;
+  padding: 10px 20px;
+  cursor: pointer;}
+
+button:hover {
+ background: #ffd700;
+  color: #111;}
+console.log("CryptoGold loaded");
+
+<body>
+<h2>تسجيل الدخول</h2>
+<form action="dashboard.html">
+<input placeholder="Email">
+<input type="password" placeholder="Password">
+<button>دخول</button>
+</form>
+</body>
+</html>
